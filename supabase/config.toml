@@ -14,7 +14,7 @@ major_version = 17
 
 [db.seed]
 enabled = true
-sql_paths = ["./seed/local-questions.sql"]
+sql_paths = ["./seed/local-questions.sql", "./seed/local-duel-questions.sql"]
 
 [auth]
 enabled = true
