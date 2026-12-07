@@ -1,0 +1,2 @@
+# QuizClash
+Quizz game
