@@ -1,0 +1,4 @@
+id,category,difficulty,format,prompt,option_0,option_1,option_2,option_3,correct_option,correct_value,tolerance,correct_boolean,explanation,source_url,editorial_status
+example-mcq,sport,easy,mcq,Quel sport se joue avec un volant ?,Tennis,Badminton,Tennis de table,Squash,1,,,,"Le badminton se joue avec un volant et des raquettes.",https://www.olympics.com/fr/sports/badminton/,draft
+example-estimate,sciences,medium,estimate,Quel est le numéro atomique de l’oxygène ?,,,,,,8,4,,"Un noyau d’oxygène contient huit protons.",https://iupac.org/what-we-do/periodic-table-of-elements/,review
+example-rapid,sciences,medium,rapid,Le symbole chimique de l’hélium est He.,,,,,,,,true,"He désigne l’hélium. Son numéro atomique est 2.",https://iupac.org/what-we-do/periodic-table-of-elements/,
