@@ -4,7 +4,9 @@
 
 Le seed [local-questions.sql](local-questions.sql) active 30 QCM, trois estimations et trois affirmations dans la base Supabase locale. Les QCM couvrent Histoire, Géographie et Sciences, avec trois questions faciles, quatre intermédiaires et trois difficiles par catégorie. Chaque question a une correction, une explication et une source.
 
-Le seed sert aux tests et aux parties locales. Pour appliquer les migrations en production, lancez `supabase db push` sans l’option `--include-seed`. Réservez le script et les identifiants `local-*` aux bases de développement. La banque de production suit le processus de revue ci-dessous.
+Le seed [local-duel-questions.sql](local-duel-questions.sql) complète le premier avec douze affirmations. Les deux fichiers fournissent ensemble les quinze affirmations de la manche Vrai/Faux rafale et les trois estimations de la manche Juste Prix.
+
+Ces seeds servent aux tests et aux parties locales. Pour appliquer les migrations en production, lancez `supabase db push` sans l’option `--include-seed`. Réservez les scripts et les identifiants `local-*` aux bases de développement. La banque de production suit le processus de revue ci-dessous.
 
 ## Importer un CSV
 
